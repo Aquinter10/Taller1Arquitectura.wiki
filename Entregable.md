@@ -1,0 +1,1 @@
+# Aspectos del proyecto.
